@@ -1,0 +1,7 @@
+.venv
+/.venv
+
+
+# Ignored due to file size limit exceed
+# Resources has campasx 100 days of ml notes pdf
+/resources
